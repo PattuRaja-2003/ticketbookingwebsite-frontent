@@ -112,5 +112,20 @@
   max-width: 100%;
 }
 }
-@media screen and (min-width:768px){
+@media screen and (min-width:1023px){
+    .Home{
+    padding: 2rem;
+    max-width: 80%;
+  }
+   .Home h1{
+  font-size: 4rem;
+}
+.Link-Container{
+  width: 100%;
+  font-size: 0.8rem;
+}
+.homeParagraph{
+  font-size: 0.8rem;
+  max-width: 50%;
+}
 }

@@ -15,6 +15,7 @@ const TicketBooking = () => {
   const[selecttime,setselecttime]=useState()
   const[selectseat,setSelectedSeats]=useState([])
   const[selectmovie,setSelectMovie]=useState({})
+  const [loading,setLoading]=useState(false)
   const[booking,setBooking]=useState(false)
   const{user}=useContext(SelectedMovieContext)
   const[searchParam]=useSearchParams()
@@ -80,6 +81,7 @@ const handleBooking=()=>{
 
 const handleClick=async()=>{
   try{
+    setLoading(true);
     const payload={
       movieId:params.id,
       time:selecttime,
@@ -93,6 +95,8 @@ const handleClick=async()=>{
   }
   catch(error){
     console.log(error)
+  }finally{
+    setLoading(false)
   }
   setBooking(false)
 }
@@ -119,7 +123,9 @@ const handleClick=async()=>{
             <p>Seats:{selectseat}</p>
           </div>
         </div>
-        <button className={TicketStyle.BookingBtn} onClick={handleClick}>Booking</button>
+        <button className={TicketStyle.BookingBtn} onClick={handleClick}>
+          {loading?"Processing...":"Confirm Booking"}
+        </button>
         </div>
       </div>
       </div>
