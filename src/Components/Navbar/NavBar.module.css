@@ -1,0 +1,132 @@
+
+.Navbar{
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 1rem;
+}
+.NavItem{
+  display: flex;
+  gap: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+.NavItem li:hover{
+  color: #f84565;
+}
+.Navbtn{
+  background-color: #f84565;
+  width: 5rem;
+  height: 2.4rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+.LeftSide{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.MenuBar{
+  display: none;
+}
+.Center{
+  background-color: #1b2330;
+  border: solid 1px white;
+  padding: 1rem;
+  border-radius: 1rem;  
+}
+.NavClose{
+  display: none;
+}
+.Login{
+  position: absolute;
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.LoginStyle{
+  position: fixed;
+  top: 0rem;
+  left: 0rem;
+   background-color: rgba(0, 0, 0, 0.726);
+   width: 100vw;
+   height: 100vh;
+}
+input:focus{
+  outline: none;
+}
+@media screen and (max-width:320px){
+  .Center{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    border: none;
+    left:0;
+    background-color: #1b2330d7;  
+  }
+  .NavItem{
+    padding: 5rem;
+    top: 100px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .MenuBar{
+    display: block;
+}
+.RightSide img{
+  width: 120px;
+}
+.NavClose{
+  display: block;
+  position: absolute;
+  top: 2rem;
+ right: 1.8rem;
+ font-size: 1.5rem;
+}
+}
+@media screen and (max-width:430px){
+  .Center{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 20rem;
+    border-radius: 0;
+    border: none;
+    left:-100%;
+    background-color: #1d1b30d2;  
+  }
+  .NavItem{
+    padding: 5rem;
+    top: 100px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .MenuBar{
+    display: block;
+}
+.RightSide img{
+  width: 150px;
+}
+.NavClose{
+  display: block;
+  position: absolute;
+  top: 0.5rem;
+ right: 1.8rem;
+ font-size: 1.5rem;
+}
+}
+@media screen and (min-width:768px){
+}
+@media screen and (min-width:1024px){
+}
+@media screen and (min-width:1440px){
+  
+}

@@ -1,0 +1,239 @@
+.Container{
+      background: radial-gradient(circle at center, #0b0f1a 100%, #3b0d14 30%
+    );
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column; 
+    padding-top: 5rem;
+    z-index: -10;
+}
+.Heading{
+  border: 1px solid #531d27;
+  width: 85%;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+   border-radius: 5px;
+}
+.Booknow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+   
+}
+.ChooseDate{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.DateBtn{
+    background-color: transparent;
+    border: 1px solid #531d27;
+    width: 3.5rem;
+    height: 4rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.Booknowbtn button{
+    width: 6.5rem;
+    background-color:#f84565;
+    height: 2.5rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+}
+.actorImg{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    
+}
+.actorlist{
+     display:flex ;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 1rem;
+     padding: 0.4rem;
+}
+.actorslist{
+    display: flex;
+}
+.MovieStyle{
+    width: 90%;
+    padding: 1rem;
+    display: flex;
+}
+.Movieslist{
+    width: 90%;
+}
+.Image{
+    width: 25%;
+}
+.Image img{
+    border-radius: 20px;
+    width: 300px;
+}
+.Contant{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+.btnContainer{
+    display: flex;
+    gap: 1.1rem;
+}
+.btnContainer a{
+    width: 13rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+
+}
+@media screen and (max-width:380px){
+    .Booknow{
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+    .Movieslist{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+.MovieStyle{
+    flex-direction: column;
+    width: 100%;
+}
+.Image{
+    width: 100%;
+}
+.Image img{
+    width: 275px;
+}
+.Contant{
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 1rem;
+}
+.btnContainer{
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+}
+@media screen and (min-width:420px){
+    .Booknow{
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+    .Movieslist{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+.MovieStyle{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.Image{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.Image img{
+    width: 275px;
+}
+.Contant{
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 1rem;
+}
+.btnContainer{
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+}
+@media screen and (min-width:720px){
+    .Booknow{
+        flex-direction: row;
+        gap: 20px;
+        width: 100%;
+    }
+     .Movieslist{
+        width: 100%;
+    }
+.MovieStyle{
+    flex-direction: row;
+}
+.Image{
+    width: 100%;
+    display: flex;
+}
+.Image img{
+    width: 275px;
+}
+.Contant{
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 1rem;
+}
+.btnContainer{
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+}
+@media screen and (min-width:1024px){
+    .Booknow{
+        flex-direction: row;
+        gap: 20px;
+        width: 100%;
+    }
+     .Movieslist{
+        width: 100%;
+    }
+.MovieStyle{
+    flex-direction: row;
+    justify-content: left;
+}
+.Image{
+    width: 25%;
+     justify-content: right;
+}
+.Image img{
+    width: 275px;
+}
+.Contant{
+    width: 45%;
+    font-size: 0.8rem;
+    padding: 1rem;
+    
+}
+.btnContainer{
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+}
+}

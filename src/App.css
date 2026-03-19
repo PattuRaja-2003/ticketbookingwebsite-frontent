@@ -1,0 +1,116 @@
+.container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient( circle at center,#3b0d14 10%,#0b0f1a );
+}
+.Home-container{
+  background: url('../src/Components/assest/backgroundImage.png') no-repeat;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 110%;
+}
+.Link-Container{
+  width: 80%;
+}
+.Home{ 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  width: 100%;
+}
+.HomeBtn{
+  width: 10rem;
+  background-color: #f84565;
+  height: 2.5rem;
+  display: flex;
+  justify-content: center;
+  font-family: "Aclonica", sans-serif;
+  align-items: center;
+  border-radius: 0.5rem;
+  gap: 0.5rem;
+  cursor: pointer;
+  border: none;
+}
+.HomeBtn:hover{
+  background-color: #1b2330;
+  color: #f84565;
+}
+.HomeLogo{ 
+  width: 12rem;
+}
+.Headling{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem
+}
+.homeParagraph{
+  font-size: 1rem;
+  max-width: 55%;
+}
+.trailers{
+  padding: 2rem;
+}
+.Link-Container{
+  width: 100%;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media screen and (max-width:380px){
+  .Home{
+    padding: 1rem;
+    max-width: 90%;
+  }
+  .Home h1{
+  font-size: 2.5rem;
+}
+.homeParagraph{
+  font-size: 0.8rem;
+  max-width: 100%;
+}
+}
+@media screen and (min-width:424px){
+  .Home{
+    padding: 1rem;
+    max-width: 90%;
+  }
+  .Home h1{
+  font-size: 2.8rem;
+}
+.Link-Container{
+  width: 100%;
+  font-size: 0.8rem;
+}
+.homeParagraph{
+  font-size: 0.8rem;
+  max-width: 100%;
+}
+}
+@media screen and (min-width:768px){
+  .Home{
+    padding: 2rem;
+    max-width: 80%;
+  }
+   .Home h1{
+  font-size: 4rem;
+}
+.Link-Container{
+  width: 100%;
+  font-size: 0.8rem;
+}
+.homeParagraph{
+  font-size: 0.8rem;
+  max-width: 100%;
+}
+}
+@media screen and (min-width:768px){
+}

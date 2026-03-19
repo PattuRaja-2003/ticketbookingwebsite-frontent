@@ -1,0 +1,77 @@
+.condeiner{
+    color: rgb(69, 58, 58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    
+}
+.loginCondeiner{
+     background-color: rgb(235, 221, 221);
+     padding: 2rem;
+     border-radius: 1rem;
+     display:flex;
+     gap: 2rem;
+    
+}
+.signinCondeiner{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    height: 385px;
+    width: 330px;
+}
+.signHeading{
+    text-align: center;
+    padding-bottom: 2rem;
+    font-size: 0.8rem;
+}
+.signInputbox{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.signinCondeiner input{
+    width: 20rem;
+    height: 2rem;
+    border-radius: 5px;
+    padding: 5px;
+    border: 2px solid rgba(128, 128, 128, 0.408);
+}
+.close{
+    font-size: 1.5rem;
+    position: relative;
+    left: 19rem;
+    cursor: pointer;
+}
+.Login{
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+}
+.btn1{
+    background-color: white;
+    cursor: pointer;
+    color: black;
+    width: 20rem;
+    height: 2rem;
+    border-radius: 5px;
+    display: flex;    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+    border: 1px solid rgba(128, 128, 128, 0.408);
+}
+.btn2{
+    background-color: rgb(37, 30, 30);
+    cursor: pointer;
+    color: white;
+    width: 20rem;
+    height: 2rem;
+    border-radius: 5px;
+    display: flex;    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}

@@ -1,0 +1,90 @@
+.Container{
+       background: radial-gradient(
+      circle at center,
+    #0b0f1a 50%,
+    #3b0d14 
+  );
+}
+.Condeinar{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column; 
+    gap: 0rem;
+    width: 100%;
+    align-items:center;
+    justify-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.Movieslist{  
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 2rem;
+    
+}
+.MoviesCard{
+  background-color: #1E293B;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0.7rem;
+    gap: 1rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    height: 410px;
+    width: 100%;    
+}
+.MoviesCard p{
+    font-size: 0.6rem;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+.Buybtn{
+    width: 6rem;
+    height: 1.8rem;
+    background-color:  #f84565;
+    border: none;
+     border-radius: 0.5rem;
+     font-size: 0.7rem;
+}
+.Headling{
+    padding: 2.5rem ;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 75rem;
+}
+@media screen and (max-width:320px) {
+    .Movieslist{
+        grid-template-columns: auto;
+    }
+}
+@media screen and (min-width:425px) {
+    .Movieslist{
+        grid-template-columns: auto;
+    }
+}
+@media screen and (min-width:760px) {
+    .Movieslist{
+        grid-template-columns: auto auto;
+    }
+}
+@media screen and (min-width:1024px) {
+    .Movieslist{
+        grid-template-columns: auto auto auto;
+    }
+}
+@media screen and (min-width:1024px) {
+    .Movieslist{
+        grid-template-columns: auto auto auto;
+    }
+}
+@media screen and (min-width:1440px) {
+    .Movieslist{
+        grid-template-columns: auto auto auto auto;
+    }
+}

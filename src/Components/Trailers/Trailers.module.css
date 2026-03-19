@@ -1,0 +1,89 @@
+.condainer{
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: right;
+    gap: 1rem;
+    
+}
+.condainer iframe{
+   height: 525px;
+   width:70%
+}
+.Videos{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+.Videos img{
+    border-radius: 1rem;
+    width: 175px;
+}
+@media screen and (max-width:320px){
+.condainer iframe{
+   height: 250px;
+   width:130%
+}
+.Videos {
+    /* display: flex; */
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.Videos img{
+    border-radius: 0;
+    width: 200px;
+}
+}
+@media screen and (min-width:375px){
+.condainer iframe{
+   height: 250px;
+   width:130%
+}
+.Videos {
+    /* display: flex; */
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    width: 100%;
+}
+.Videos iframe{
+    border-radius: 0rem;
+    width: 200px;
+}
+}
+@media screen and (min-width:760px){
+.condainer iframe{
+   height: 400px;
+   width:130%
+}
+.Videos {
+    /* display: flex; */
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    width: 100%;
+}
+.Videos iframe{
+    border-radius: 0rem;
+    width: 200px;
+}
+}
+@media screen and (min-width:1024px){
+.condainer iframe{
+   height: 500px;
+   width:80%
+}
+.Videos {
+    /* display: flex; */
+    display: flex;
+}
+.Videos iframe{
+    border-radius: 0rem;
+    width: 200px;
+}
+}
