@@ -5,7 +5,7 @@ import { SelectedMovieContext } from '../../Context/SelectMovies';
 import axios from 'axios';
 import { FaPlay } from "react-icons/fa6";
 import { FcGoogle } from "react-icons/fc";
-
+import { ToastContainer,toast } from 'react-toastify';
 const Login = () => {
   const{signup}=useContext(SelectedMovieContext)
   const{setSignup}=useContext(SelectedMovieContext)
@@ -45,7 +45,7 @@ const sumbitSignup= async()=>{
       let res=await axios.post(`https://ticketbookingwebsite.onrender.com/user/register`,payload)
       settoken(res.data.data.token)
       setUser(res.data.data.result)
-      alert(res.data.massage)
+      toast(res.data.massage)
     } catch (error) {
       alert(error.response.data.massage)
     }
@@ -65,7 +65,7 @@ const sumbitSignin= async()=>{
       let res=await axios.post(`https://ticketbookingwebsite.onrender.com/user/login`,payload)
       settoken(res.data.data.token)
       setUser(res.data.data.user)
-     alert(res.data.massage)
+     toast(res.data.massage)
     } catch (error) {
       console.log(error)
     }
@@ -78,7 +78,9 @@ const sumbitSignin= async()=>{
 
   return (
     <div className={style.condeiner} >
+      
       <div className={style.loginCondeiner} style={{display:signup?'none':'block'}}>
+        <ToastContainer position='top-center'/>
         <IoCloseSharp className={style.close} onClick={()=>(setSignup(false))}/>
         <div className={style.signinCondeiner} style={{display:login?'block':'none'}}>
           <div className={style.signHeading}>

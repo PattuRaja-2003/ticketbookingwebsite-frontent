@@ -6,9 +6,11 @@
   overflow-x: hidden; 
   text-decoration: none;
   font-family: 'Poppins', sans-serif;
+
 }
 body{
   color: white;
+  scroll-behavior: smooth;
 }
 a,button{
   color: white;

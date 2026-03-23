@@ -14,17 +14,23 @@ import Actor9 from '../assest/Patrick Warburton.jpg'
 import Actor11 from '../assest/Danny Trejo.jpg'
 import Actor12 from '../assest/Nate Torrence.jpg'
 import Footer from '../Footer/Footer'; 
-import {Link ,useParams} from 'react-router-dom';
+import {Link ,Navigate,useParams, useNavigate} from 'react-router-dom';
 import Movies from '../Movies/Movies';
 import axios from 'axios';
+import { Error } from '../Error';
+import { ToastContainer, toast } from 'react-toastify';
 
 const Booknow = () => {
   const[bgcolor,setbgcolor]=useState(); 
   const[date,setDate]=useState()
   const [selectedMovie, setSelectedMovie] = useState({})  
+  const[loading,setLoading]=useState(false)
+  const navigate = useNavigate()
+
   const params=useParams()
     const movies= async()=>{
     try {
+      console.log(params.id);
       let res=await axios.get('https://ticketbookingwebsite.onrender.com/movies/findOne/'+params.id)
       setSelectedMovie(res.data.data.result)
     } catch (error) {
@@ -33,10 +39,18 @@ const Booknow = () => {
   }
   useEffect(()=>{
     movies()
-  })
+  },[params.id])
     const selectDate=(id,date)=>{
     setbgcolor(id)
     setDate(date)
+  }
+  console.log(date)
+  const DateSelected=()=>{  
+      if(!date){
+        toast("Please select a date");
+        return
+      }
+      return navigate('/TicketBooking/'+selectedMovie._id+'?date='+date)
   }
   const actorimg=[
     {
@@ -92,6 +106,7 @@ const Booknow = () => {
   const dates=["Thu 19 Jun'26"," Fri 20 Jun'26"]
   return (
     <div className={BooknowStyle.Container} >
+        <ToastContainer  position='top-center'/>
       <div className={BooknowStyle.MovieStyle}>
         <div className={BooknowStyle.Image}>
           <img src={selectedMovie.img} alt=""  height={'400px'}/>
@@ -134,13 +149,13 @@ const Booknow = () => {
             <HiChevronRight />
           </div>
           <div className={BooknowStyle.Booknowbtn}>
-            <button> <a><Link to={'/TicketBooking/'+selectedMovie._id+'?date='+date} > Book Now</Link></a></button>
+            <button onClick={DateSelected}> Book Now</button>
           </div>
         </div>
       </div>
       <div className={BooknowStyle.Movieslist} >
         <h3>You May Also Like</h3>
-        <a href=""><Movies /></a>
+         <Movies />
       </div>
       <div className={BooknowStyle.Footer}>
         <Footer />

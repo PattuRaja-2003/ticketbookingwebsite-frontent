@@ -102,6 +102,11 @@
     cursor: pointer;
 
 }
+.error{
+    position: fixed;
+    top: -50px;
+    transition: 1s;
+}
 @media screen and (max-width:380px){
     .Booknow{
         flex-direction: column;

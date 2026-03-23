@@ -8,6 +8,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import axios from 'axios';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { SelectedMovieContext } from '../../Context/SelectMovies';
+import { ToastContainer,toast } from 'react-toastify';
 
 
 const TicketBooking = () => {
@@ -23,7 +24,7 @@ const TicketBooking = () => {
   const date=searchParam.get('date')
  const handleSelect = (id) => {
     if(bgcolor==null){
-    alert('Please Select Your Time')
+    toast('Please Select Your Time')
      }
    else if(selectseat.includes(id)) {
       setSelectedSeats(selectseat.filter(s => s !== id));
@@ -69,10 +70,10 @@ const clickTime=(id,time)=>{
 }
 const handleBooking=()=>{
     if(!user){
-    alert('Please Login in your account')
+    toast('Please Login in your account')
   }
   else if(selectseat.length==0){
-    alert('Please Select Your Seats')
+    toast('Please Select Your Seats')
   }
    else{
     setBooking(true)
@@ -102,6 +103,7 @@ const handleClick=async()=>{
 }
   return (
     <div className={TicketStyle.MainContainer} >
+      <ToastContainer position='top-center'/>
       <div style={{display:booking?"block":"none"}}>
       <div className={TicketStyle.cardContainer} >
           <div className={TicketStyle.bookingContainer}>
