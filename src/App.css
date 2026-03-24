@@ -49,7 +49,16 @@
 .Headling{
     display: flex;
     justify-content: space-between;
-    padding: 2rem
+    align-items: center;
+    padding: 2rem;
+    width: 100vw;
+}
+.MoviesPage{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 80%;
 }
 .homeParagraph{
   font-size: 1rem;

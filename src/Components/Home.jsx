@@ -19,17 +19,11 @@ const Home = () => {
           <p> Action | Adventure | Sci-Fi <BiCalendarAlt/>  2018 <BsClock/>  2h 8m</p>
           <p>In a post-apocalyptic world where cities ride on wheels and consume each other to survive, two people meet in London and try to stop a conspiracy.</p>
           </div>
-          <button className='HomeBtn'>Explore Movies  <BsArrowRight  fontSize={"1.5rem"}/> </button>
+          <a className='HomeBtn' href="#Movies">Explore Movies  <BsArrowRight  fontSize={"1.5rem"}/></a>
         </div>
     </div>
-    <div className='Link-Container'>
-        <div className='MoviesPage'>
-          <div className='Headling'>
-        <h3>Now Showing</h3>
-        <h4 style={{cursor:'pointer'}}> <Link to={'/MoviesList'}> Viwe All <BsArrowRight/> </Link></h4>
-      </div>
-        <Movies />
-        </div>
+    <div className='Link-Container' id='Movies'>
+      <Movies />
         <div className='trailers'>
           <h3>Trailers</h3>
         <Trailers/>

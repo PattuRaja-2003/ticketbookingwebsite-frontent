@@ -1,0 +1,17 @@
+.condainer{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 3.5rem;
+    height: 100vh;
+}
+.loader {
+  width: 65px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid rgb(255, 255, 255);
+  border-right-color: #cb1839;
+  animation: l2 1s infinite linear;
+}
+@keyframes l2 {to{transform: rotate(1turn)}}
